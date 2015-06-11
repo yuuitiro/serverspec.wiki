@@ -7,3 +7,6 @@ but specinfra not enough support for old FreeBSD (for example 7.0-RELEASE before
 
 'getent' command problems. 'getent' is sh internal function in FreeBSD 7.0-RELEASE before. '/usr/sbin/getent' exist from FreeBSD 7.0-RELEASE. *** matcher don't success test.
 
+|test|test|test|
+|----|----|----|
+|aaa | aaa | aaa|
